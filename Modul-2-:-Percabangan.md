@@ -92,3 +92,92 @@ public class Percabangan {
 }
 ```
 ## Switch Case 
+Selain percabangan `If-Else if-Else` juga terdapat metode percabangan yaitu `Switch Case`. Berbeda dengan If-Else, pada Switch Case kondisinya haruslah sebuah nilai constant atau secara tidak langsung pada switch case hanya mendukung `==` pada relation operator. Adapun constant value yang dapat digunakan dapat berupa tipe data integer atau char. Untuk menggunakan Switch Case dapat mengikuti struktur berikut:
+```Java
+switch (value){
+  case condition:
+      // statement
+      break;
+  case condition:
+      // statement
+      break;
+  default:
+      // statement
+      break;
+}
+```
+Pada struktur di atas value akan dicocokkan dengan condition pada case apakah sama atau tidak. Jika iya maka statement akan dieksekusi tetapi jika tidak maka akan dilakukan pencocokan berikutnya hingga ke default case. `Break` berguna untuk menghentikkan eksekusi program pada case di bawahnya jika suatu case di atasnya terpenuhi. Adapun contoh implementasi dari Switch Case adalah sebagai berikut:
+```Java
+import java.util.Scanner;
+
+public class Percabangan {
+    public static void main(String[] args) {
+       Scanner input = new Scanner(System.in);
+       int a = input.nextInt();
+       switch (a){
+           default:
+               System.out.println("tidak valid");
+               break;
+           case 1:
+               System.out.println("angka 1");
+               break;
+           case 2:
+               System.out.println("angaka 2");
+               break;
+       }
+    }
+}
+```
+## Contoh Kode Program
+Adapun berikut beberapa contoh kode program percabangan menggunakan If-Else dan Switch Case:
+### CONTOH 1
+```Java
+class Percabangan {
+    public static void main (String args[]) {
+        char firstInitial = 'a';
+        System.out.println("Masukkan huruf awal nama anda: ");
+        try {
+            firstInitial = (char)System.in.read();
+        } catch (Exception e) {
+            System.out.println("Error: " + e.toString());
+        }
+        if (firstInitial == 'a')
+            System.out.println("Nama anda pasti Asep!");
+        else if (firstInitial == 'b')
+            System.out.println("Nama anda pasti Brodin!");
+        else if (firstInitial == 'c')
+            System.out.println("Nama anda pasti Cecep!");
+        else
+            System.out.println("Nama anda tidak terkenal!");
+    }
+}
+```
+
+### CONTOH 2
+```Java
+class Percabangan {
+    public static void main (String args[]) {
+        char firstInitial = 'a';
+        System.out.println("Masukkan huruf awal nama anda:");
+        try {
+            firstInitial = (char)System.in.read();
+        } catch (Exception e) {
+            System.out.println("Error: " + e.toString());
+        }
+        switch (firstInitial) {
+            case 'a':
+                System.out.println("Nama anda pasti Asep!");
+                break;
+            case 'b':
+                System.out.println("Nama anda pasti Brodin!");
+                break;
+            case 'c':
+                System.out.println("Nama anda pasti Cecep!");
+                break;
+            default:
+                System.out.println("Nama anda tidak terkenal!");
+        }
+    }
+}
+
+```
