@@ -62,7 +62,7 @@ public class Percabangan {
 }
 ```
 Pada contoh di atas terdapat dua kondisi pada if yaitu `a > 0` dan `a < 10` yang mana keduanya harus bernilai true sehingga if akan bernilai true.
-## Percabangan Else - If
+# Percabangan Else - If
 Selain IF dan Else juga terdapat `Else - If`. Dengan menggunakan else if dimungkinkan terdapat lebih dari 2 percabangan dengan setiap percabangannya memiliki kondisinya masing masing. Untuk menggunakan else if dapat digunakan struktur sebagai berikut:
 ```Java
 if (condition) {
@@ -91,7 +91,7 @@ public class Percabangan {
     }
 }
 ```
-## Switch Case 
+# Switch Case 
 Selain percabangan `If-Else if-Else` juga terdapat metode percabangan yaitu `Switch Case`. Berbeda dengan If-Else, pada Switch Case kondisinya haruslah sebuah nilai constant atau secara tidak langsung pada switch case hanya mendukung `==` pada relation operator. Adapun constant value yang dapat digunakan dapat berupa tipe data integer atau char. Untuk menggunakan Switch Case dapat mengikuti struktur berikut:
 ```Java
 switch (value){
@@ -128,7 +128,7 @@ public class Percabangan {
     }
 }
 ```
-## Contoh Kode Program
+# Contoh Kode Program
 Adapun berikut beberapa contoh kode program percabangan menggunakan If-Else dan Switch Case:
 ### CONTOH 1
 ```Java
