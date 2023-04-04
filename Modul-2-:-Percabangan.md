@@ -180,6 +180,33 @@ class Percabangan {
     }
 }
 ```
+# SOAL LATIHAN
+Brando adalah seorang mahasiswa semester 2 prodi sistem informasi. Pada mata kuliah Pemrograman Berorientasi Objek, Brando harus lulus dengan nilai minimal 75 (B). Nilai akhir didapatkan dari nilai rata - rata tugas, UTS, dan UAS. Jika Brando mendapatkan nilai rata – rata di bawah 75 maka Brando mendapatkan kesempatan untuk mengikuti ujian perbaikan nilai sebanyak sekali. 
+Untuk mempersiapkan rencana selanjutnya, Brando membuat sebuah program yang menginputkan nilai dari tugas, UTS, dan UAS dan mengoutputkan hasil apakah Brando lulus, harus remidi, atau harus mengulang. 
+Jika Brando lulus, outputkan juga indeks nilai Brando dengan ketentuan (A) untuk nilai minimal 90 dan (B) untuk nilai minimal 75.
+Jika Brando harus remidi, maka outputkan nilai minimal yang harus didapatkan Brando pada ujian remidi agar lulus mata kuliah tersebut. 
+
+Sample Input 1
+```
+78
+78
+50
+```
+Sample Output 1
+```
+Nilai anda kurang, harap ikuti remidi dengan mendapat nilai minimal 94.0
+```
+Sample Input 2
+```
+90
+100
+85
+```
+Sample Output 2
+```
+Anda lulus dan mendapatkan nilai A
+```
+
 # TUGAS
 1. Buatlah program untuk menentukan suatu tahun kabisat atau bukan dimana tahun dibatasi mulai dari tahun 1900 sampai dengan tahun 2005.
    Contoh tampilan:
