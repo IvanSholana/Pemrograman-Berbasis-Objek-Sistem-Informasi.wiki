@@ -220,3 +220,6 @@ Anda lulus dan mendapatkan nilai A
    Masukkan tahun (1900-2005) : 2008
    Maaf, tahun input diatas 2005
    ```
+**LAPORAN RESMI**
+Kumpulkan hasil percobaan di atas dan tambahkan analisa untuk tiap percobaan,
+latihan, dan tugas yang telah dibuat
