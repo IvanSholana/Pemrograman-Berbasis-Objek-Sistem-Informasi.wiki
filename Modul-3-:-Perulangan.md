@@ -153,7 +153,12 @@ Analisis output di atas dan jawablah bagaimana cara mengoutputkan sebuah angka m
    ```
    Lampu hidup
    ```
-
+2. Buatlah program untuk menampilkan deret Fibonacci
+Contoh tampilan :
+```
+Masukkan berapa deret Fibonacci? 8
+8 deret Fibonacci = 1 1 2 3 5 8 13 21 
+```
 # Contoh Kode Program Lain:
 ## For Looping
 ```Java
@@ -218,3 +223,13 @@ public class BreakLabel {
 }
 
 ```
+# Tugas
+1. Buatlah program untuk menampilkan deret bilangan genap dari 2 sampai dengan 20
+kecuali kelipatan 6.
+Contoh tampilan :
+```
+2 4 8 10 14 16 20
+```
+**LAPORAN RESMI**
+Kumpulkan hasil percobaan di atas dan tambahkan analisa untuk tiap percobaan,
+latihan, dan tugas yang telah dibuat.
