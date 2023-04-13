@@ -181,31 +181,52 @@ class Percabangan {
 }
 ```
 # SOAL LATIHAN
-Brando adalah seorang mahasiswa semester 2 prodi sistem informasi. Pada mata kuliah Pemrograman Berorientasi Objek, Brando harus lulus dengan nilai minimal 75 (B). Nilai akhir didapatkan dari nilai rata - rata tugas, UTS, dan UAS. Jika Brando mendapatkan nilai rata – rata di bawah 75 maka Brando mendapatkan kesempatan untuk mengikuti ujian perbaikan nilai sebanyak sekali. 
+1. Brando adalah seorang mahasiswa semester 2 prodi sistem informasi. Pada mata kuliah Pemrograman Berorientasi Objek, Brando harus lulus dengan nilai minimal 75 (B). Nilai akhir didapatkan dari nilai rata - rata tugas, UTS, dan UAS. Jika Brando mendapatkan nilai rata – rata di bawah 75 maka Brando mendapatkan kesempatan untuk mengikuti ujian perbaikan nilai sebanyak sekali. 
 Untuk mempersiapkan rencana selanjutnya, Brando membuat sebuah program yang menginputkan nilai dari tugas, UTS, dan UAS dan mengoutputkan hasil apakah Brando lulus, harus remidi, atau harus mengulang. 
 Jika Brando lulus, outputkan juga indeks nilai Brando dengan ketentuan (A) untuk nilai minimal 90 dan (B) untuk nilai minimal 75.
 Jika Brando harus remidi, maka outputkan nilai minimal yang harus didapatkan Brando pada ujian remidi agar lulus mata kuliah tersebut. 
 
-Sample Input 1
-```
-78
-78
-50
-```
-Sample Output 1
-```
-Nilai anda kurang, harap ikuti remidi dengan mendapat nilai minimal 94.0
-```
-Sample Input 2
-```
-90
-100
-85
-```
-Sample Output 2
-```
-Anda lulus dan mendapatkan nilai A
-```
+   **Sample Input 1**
+   ```
+   78
+   78
+   50
+   ```
+   **Sample Output 1** 
+   ```
+   Nilai anda kurang, harap ikuti remidi dengan mendapat nilai minimal 94.0
+   ```
+   **Sample Input 2**
+   ```
+   90
+   100
+   85
+   ```
+   **Sample Output 2**
+   ```
+   Anda lulus dan mendapatkan nilai A
+   ```
+
+2. Kobo membeli n buah donat ke sebuah toko karena mendapatkan informasi bahwa teman - temannya akan datang bermain ke rumahnya. Ketika membeli donat kobo membawa sebuah keranjang yang mampu menapung x gram donat. Di toko donat Kobo yang kobo datangi ternyata donat yang dijual memiliki berat yang berbeda / pcs pada setiap jenisnya. Bantu kobo untuk menentukkan apakah kobo dapat membeli n buah donat dengan berat x gram per pcsnya dengan membandingkannya dengan berat yang dapat ditampung oleh tas kobo.
+
+    **Sample Input 1**
+    ```
+    5 15 3
+    ```
+    **Sample Output 1**
+    ```
+    YEAY Kobo berhasil membeli donat!!!
+    ```
+
+    **Sample Input 2**
+    ```
+    5 10 3
+    ```
+    **Sample Output 2**
+    ```
+    Tas Kobo Jebol!!!
+    ```
+    Nb: input pertama adalah berat donat, input kedua adalah kemampuan berat yang dapat ditampung tas kobo, input ketiga adalah jumlah donat yang Kobo beli
 
 # TUGAS
 1. Buatlah program untuk menentukan suatu tahun kabisat atau bukan dimana tahun dibatasi mulai dari tahun 1900 sampai dengan tahun 2005.
