@@ -101,6 +101,58 @@ bba
 ba
 ```
 Perulangan b akan dijalankan pada setiap perulangan a.
+## Break and Continue
+Ketika melakukan looping, terdapat sebuah statement yang dapat merubah arah berjalannya looping yaitu `break` dan `continue`.
+`Break` akan menghentikan looping secara paksa ketika suatu kondisi terpenuhi meskipun kondisi dari loopingnya sendiri masih menghasilkan nilai true. Contoh:
+```Java
+for(int a = 0; a < 100; a++){
+    System.out.print(a + " ");
+    if(a == 5){
+      break;
+    }
+}
+```
+Output:
+```
+1 2 3 4 5
+```
+Program di atas akan berhenti di 5 terlepas dari kondisi pada for yang memerintahkan perulangan tersebut melakukan perulangan hingga 100.
+
+Kemudian, statement continue merupakan statement yang akan memerintahkan program untuk melewati seluruh statement di bawah statement continue dan melakukan perulangan selanjutnya tanpa melakukan keseluruhan statement di bawah continue. Contoh:
+```Java
+for(int x = 0; x < 10; x++){
+       if(x == 5){
+          continue;
+       }
+       System.out.print(x + " ");
+}
+```
+Output:
+```
+0 1 2 3 4 6 7 8 9 
+```
+Nilai 5 akan terlewati karena ketika kondisi nilai adalah 5 maka statement continue akan dilakukan dan melewati statment di bawahnya.
+Analisis output di atas dan jawablah bagaimana cara mengoutputkan sebuah angka meskipun angka tersebut  masuk ke dalam kondisi continue dan bagaimana cara untuk melakukan continue terhadap sebuah range angka. Contoh dari 1 - 10 nilai 5 hingga 7 akan dilewati dan menghasilkan output 1 2 3 4 8 9 10.
+
+## Latihan Soal
+1. Terdapat sebanyak n tombol dan sebuah lampu dengan kondisi mati, untuk menghidupkan lampu maka perlu menekan sekali sebuah tombol. Namun, tombol hanya boleh ditekan ketika urutan tombol tersebut dapat membagi bersih jumlah tombol dengan sisa bagi 0. Tentukan apakah sebuah lampu akan berakhir dengan kondisi mati atau hidup jika memiliki sebanyak n buah tombol.
+
+   Sample Input 1
+   ```
+   10
+   ```
+   Sample Output 1
+   ```
+   Lampu mati
+   ```
+   Sample Input 2
+   ```
+   16
+   ```
+   Sample Output 2
+   ```
+   Lampu hidup
+   ```
 
 # Contoh Kode Program Lain:
 ## For Looping
