@@ -21,7 +21,7 @@ for(int a = 0; a < 10; a+= 2){
 ```
 Output:
 ```
-0 1 2 3 4 5 6 7 8 9 
+0 2 4 6 8 
 ```
 ## While Looping
 Jenis looping selanjutnya adalah `while loop`. Berbeda dengan for loop, while loop hanya membutuhkan sebuah inisialisasi kondisi untuk membuatnya berjalan ketika kondisi tersebut bernilai True. Namun, meskipun begitu tetap dibutuhkan suatu statement untuk menghentukan looping tersebut, karena jika tidak maka akan terjadi `infinite loop` sehingga menyebabkan `stack overflow` karena penumpukan memori yang digunakan pada RAM. Untuk menggunakan while loop maka perhatikan struktur berikut:
