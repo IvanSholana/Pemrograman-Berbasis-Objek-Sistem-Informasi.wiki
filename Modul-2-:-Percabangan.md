@@ -129,7 +129,20 @@ public class Percabangan {
 }
 ```
 # Nested If
-
+Nested if adalah kondisi dimana terdapat perulangan di dalam perulangan lain. Perulangan ini ibarat melakukan pengecekan kedua dalam sebuah sistem keamaan. Berikut contoh dari nested if:
+```Java
+int x = 80;
+        if (x > 75) {
+            if (x < 90) {
+                System.out.println("anda mendapatkan nilai B");
+            } else if (x > 90) {
+                System.out.println("anda mendapatkan nilai A");
+            }
+        } else {
+            System.out.println("anda tidak lulus");
+        }
+```
+Pada kode program di atas menunjukkan nested if yang akan dilakukan ketika kondisi `a > 75` terpenuhi yang mana akan menjalankan if berikutnya yaitu pengecekan terhadap apakah nilai `a < 90` atau `a > 80`.
 # Contoh Kode Program
 Adapun berikut beberapa contoh kode program percabangan menggunakan If-Else dan Switch Case:
 ### CONTOH 1
