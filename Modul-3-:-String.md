@@ -56,17 +56,19 @@ str1 dan str2 menunjuk ke objek yang berbeda
 
 # Mendeklarasikan String
 Untuk mendeklarasikan string maka kita dapat melakukan dengan berbagai macam cara, hal tersebut dikarenakan class string memiliki 11 constructor sehingga juga terdapat 11 cara untuk mendeklarasikan String. Adapun yang membedakannya adalah parameter yang dikirimkan kepada constructor seperi di bawah ini:
-1. String(byte[] bytes): Membuat sebuah objek String dari sebuah array byte dengan pengkodean karakter default.
-2. String(byte[] bytes, Charset charset): Membuat sebuah objek String dari sebuah array byte dengan pengkodean karakter yang ditentukan oleh objek Charset.
-3. String(byte[] bytes, int offset, int length): Membuat sebuah objek String dari sebagian array byte dengan panjang tertentu, dengan pengkodean karakter default.
-4. String(byte[] bytes, int offset, int length, Charset charset): Membuat sebuah objek String dari sebagian array byte dengan panjang tertentu, dengan pengkodean karakter yang ditentukan oleh objek Charset.
-5. String(char[] value): Membuat sebuah objek String dari sebuah array karakter.
-6. String(char[] value, int offset, int count): Membuat sebuah objek String dari sebagian array karakter dengan panjang tertentu.
-7. String(int[] codePoints, int offset, int count): Membuat sebuah objek String dari sebagian array titik kode dengan panjang tertentu.
-8. String(String original): Membuat sebuah objek String yang merupakan salinan dari sebuah String yang ada.
-9. String(StringBuffer buffer): Membuat sebuah objek String dari sebuah objek StringBuffer.
-10. String(StringBuilder builder): Membuat sebuah objek String dari sebuah objek StringBuilder
-11. String(): Membuat sebuah objek String kosong.
+1. String(): constructor kosong yang membuat objek String kosong (tanpa karakter).
+2. String(byte[]): constructor yang membuat objek String dari array byte.
+3. String(byte[], Charset): constructor yang membuat objek String dari array byte dengan menggunakan set karakter tertentu.
+4. String(byte[], int, int): constructor yang membuat objek String dari array byte dengan batasan indeks tertentu.
+5. String(byte[], int, int, Charset): constructor yang membuat objek String dari array byte dengan batasan indeks tertentu dan menggunakan set karakter tertentu.
+6. String(char[]): constructor yang membuat objek String dari array karakter.
+7. String(char[], int, int): constructor yang membuat objek String dari array karakter dengan batasan indeks tertentu.
+8. String(int[], int, int): constructor yang membuat objek String dari array integer.
+9. String(String): constructor yang membuat objek String dari String yang sudah ada.
+10. String(StringBuffer): constructor yang membuat objek String dari objek StringBuffer.
+11. String(StringBuilder): constructor yang membuat objek String dari objek StringBuilder.
+12. String(char[], boolean): constructor yang membuat objek String dari array karakter dengan opsi "mutable" (bisa diubah).
+13. String(int[], int, int, int): constructor yang membuat objek String dari array integer dengan opsi "radix" (basis bilangan).
 
 Tenang saja, kita tidak akan membahas seluruh constructor di atas karena saya juga malas hehe🤤🤞Mari kita coba bahas 2 saja pada kode program di bawah ini:
 ```Java
@@ -76,7 +78,33 @@ String str = "Hallo World";
 char chars[ ] = { 's', 'c', 'i', 'e', 'n', 'c', 'e' }; 
 String str2 = new String(chars); 
 ```
-Cara pertama akan memanggil constructor pada nomor 8 dan cara kedua akan memanggil constructor nomor 5 dan hasilnya akan sama aja yaitu sebuah objek string.
+Cara pertama akan memanggil constructor pada nomor 9 dan cara kedua akan memanggil constructor nomor 6 dan hasilnya akan sama aja yaitu sebuah objek string.
 
 # String Buffer
+String buffer juga merupakan salah satu class yang dimiliki oleh java yang digunakan untuk mempresentasikan serta mengoperasikan data berbentuk kumpulan character. Perbedaan antara string buffer dengan string biasa ialah string buffer tidak bersifat imutable sehingga dapat dilakukan manipulasi terhadap nilainya. Dikarenakan hal tersebut jugalah ketika kita melihat method yang digunakan terdapat method seperti `append()` dan `delete()` yang dapat digunakan untuk melakukan manipulasi nilai pada String Buffer. 
+
+Terdapat perbedaan dalam mendeklarasikan string buffer dan string biasa. Hal tersebut dikarenakan jumlah constructor yang berbeda antara class string buffer dan string biasa, salah satu cara untuk mendeklarasikan string buffer yaitu:
+```Java
+StringBuffer str = new StringBuffer("Hallo World");
+System.out.println(str);
+```
+Setelah dideklarasikan objek dari class string buffer maka kita dapat melakukan manipulasi nilai terhadap nilai string buffer tersebut dengan berbagai method yang tersedia seperti:
+```Java
+StringBuffer str = new StringBuffer("Hallo World");
+System.out.println(str);
+
+str.append("Apakabar?");
+
+System.out.println(str);
+
+str.delete(0,10);
+
+System.out.println(str);
+```
+Output:
+```
+Hallo World
+Hallo WorldApakabar?
+dApakabar?
+```
 
