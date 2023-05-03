@@ -276,7 +276,7 @@ public class Test {
 ```
 
 ## Soal Latihan Praktikum
-1. Pak Mistari sedang membaca berita di koran karena gatau kenapa istri Pak Mistari yang sedang hamil ngidam ingin tau berapa jumlah kata di dalam koran tersebut. Mendengar hal tersebut pak mistari mencoba mengitung secara manual tapi selalu lupa, bantu pak Mistari menghitung jumlah kata dalam kalimat dengan membuat sebuah program di dalam Java.
+Pak Mistari sedang membaca berita di koran karena gatau kenapa istri Pak Mistari yang sedang hamil ngidam ingin tau berapa jumlah kata di dalam koran tersebut. Mendengar hal tersebut pak mistari mencoba mengitung secara manual tapi selalu lupa, menggunakan method `charAt(index)` bantu pak Mistari menghitung jumlah kata dalam kalimat dengan membuat sebuah program di dalam Java.
 
 Sample Input 1
 ```
