@@ -78,7 +78,7 @@ String str = "Hallo World";
 char chars[ ] = { 's', 'c', 'i', 'e', 'n', 'c', 'e' }; 
 String str2 = new String(chars); 
 ```
-Cara pertama akan memanggil constructor pada nomor 9 dan cara kedua akan memanggil constructor nomor 6 dan hasilnya akan sama aja yaitu sebuah objek string.
+Cara pertama akan memanggil constructor pada nomor 9 dan cara kedua akan memanggil constructor nomor 6 dan hasilnya akan sama aja yaitu sebuah objek string. Jika kalian perhatikan untuk mendeklarasikan string berupa kalimat secara langsung maka digunakan tanda kutip dua `""` di antara kalimat yang dituliskan.
 
 # String Buffer
 String buffer juga merupakan salah satu class yang dimiliki oleh java yang digunakan untuk mempresentasikan serta mengoperasikan data berbentuk kumpulan character. Perbedaan antara string buffer dengan string biasa ialah string buffer tidak bersifat imutable sehingga dapat dilakukan manipulasi terhadap nilainya. Dikarenakan hal tersebut jugalah ketika kita melihat method yang digunakan terdapat method seperti `append()` dan `delete()` yang dapat digunakan untuk melakukan manipulasi nilai pada String Buffer. 
@@ -107,4 +107,190 @@ Hallo World
 Hallo WorldApakabar?
 dApakabar?
 ```
+# Percobaan
+## Percobaan 1
+Di dalam String kita dapat memasukkan sekuen dari karakter escape yang terdiri dari satu karakter back slash (\) diikuti oleh karakter escape tersebut. Karakter escape tersebut merupakan karakter khusus yang tidak dapat dituliskan secara langsung di dalam string, seperti tanda kutip ganda, tanda kutip satu, backslash, dan karakter baris baru. Contoh:
+```Java
+System.out.println("\"hari ini adalah hari jum'at\"");
+System.out.print("Baris 1\nBaris 2\nBaris 3\n");
+System.out.println("Nama Saya \t: Tomo\nNIM \t\t: 120221232\n");
+System.out.println("C:\\Windows\\System32\\");
+```
+## Percobaan 2
+Membandingkan String di java tidak bisa menggunakan operator equals (==) tetapi kita harus menggunakan method dari String yaitu equals dan equalsIgnoreCase. Sesuai dengan nama methodnya, equals digunakan untuk membandingkan objek String secara case-sensitive (huruf kecil dan besar dibedakan) dan sebaliknya equalsIgnoreCase digunakan untuk membandingkan String secara case-insensitive (huruf besar dan kecil tidak dibedakan). Contoh:
+```Java
+String str1 = "ITTS";
+String str2 = "itts";
+System.out.println(str1.equals(str2));
+System.out.println(str1.equalsIgnoreCase(str2);
+```
+## Percobaan 3
+Untuk menggabungkan string kita bisa menggunakan beberapa cara yaitu dengan menggunakan method concat maupun dengan operator + (plus) dan += (plus sama
+dengan). Cobalah kode dibawah ini. Apakah outputnya?
+```Java
+String str1 = "Monas";
+System.out.println(str1);
+String str2 = "monas";
+System.out.println(str2);
+String str3 = str1 + str2;
+System.out.println(str3);
+String str4 = str1.concat(str2);
+System.out.println(str4);
+str1 += str2;
+System.out.println(str1);
+```
+## Percobaan 4
+Pada saat kita menggunakan concatenation (penggabungan) antara objek string dengan suatu nilai atau variable yang bertipe primitive (int, char, float, dsbnya) maka secara otomatis data primitif tersebut akan dikonversi menjadi string. Cobalah kode dibawah ini. Apakah outputnya?
+```Java
+int nilai = 100;
+nilai = nilai * 2;
+System.out.println("Angka " + 1 + " adalah angka pertama bilangan bulat positif");
+System.out.println("100 x 2 = " + nilai);
+```
+## Percobaan 5
+Untuk mengganti nilai text dari String cukup menggunakan method replace dari String. Cobalah kode dibawah ini. Apakah outputnya?
+```Java
+String nama = "Dora";
+nama = nama.replace("Dor", "Ti");
+System.out.println(nama);
+```
+# Latihan
+## Latihan 1
+Apakah output program dibawah ini?
+```Java
+String s=new String("Bicycle");
+int iBegin=1;
+char iEnd=3;
+System.out.println(s.substring(iBegin,iEnd));
+```
+## Latihan 2
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class Conv {
+    public static void main(String[] args) {
+        Conv c = new Conv();
+        String s = new String("ello");
+        c.amethod(s);
+    }
+    public void amethod(String s){
+        String c = "H";
+        c += s;
+        System.out.println(c);
+    }
+}
+```
+## Latihan 3
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class EqTest3{
+    public static void main(String argv[]){
+        EqTest e = new EqTest();
+    }
+    EqTest(){
+        String s1 = "Java";
+        String s2 = "Java";
+        String s3 = "java";
+        if(s1 == s2)) {
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not equal");
+        }
+        if(s1 == s3)) {
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not equal");
+        }
+    }
+}
+```
+## Latihan 4
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class EqTest4{
+    public static void main(String argv[]){
+        EqTest e = new EqTest();
+    }
+    EqTest(){
+        String s1 = new String("Java");
+        String s2 = new String("Java");
+        String s3 = new String("java");
+        if(s1 == s2)) {
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not equal");
+        }
+        if(s1 == s3)) {
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not equal");
+        }
+    }
+}
+```
+## Latihan 5
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class EqTest5{
+    public static void main(String argv[]){
+        EqTest e = new EqTest();
+    }
+    EqTest(){
+        String s = "Java";
+        String s2 = "java";
+        if(s.equalsIgnoreCase(s2)) {
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not equal");
+        }
+    }
+}
+```
+## Latihan 6
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class EqTest6{
+    public static void main(String argv[]){
+        String str = "Java";
+        StringBuffer buffer = new StringBuffer(str);
+        if(str.equals(buffer)){
+            System.out.println("Both are equal");
+        }
+        else{
+            System.out.println("Both are not equal");
+        }
+    }
+}
+```
+## Latihan 7
+Apa yang terjadi bila kode berikut ini dikompile dan dijalankan? Jelaskan!
+```Java
+public class Test {
+    public static void main(String args[]) {
+        String str1="abc";
+        String str2="def";
+        String str3=str1.concat(str2);
+        str1.concat(str2);
+        System.out.println(str1);
+    }
+}
+```
 
+## Soal Latihan Praktikum
+1. Pak Mistari sedang membaca berita di koran karena gatau kenapa istri Pak Mistari yang sedang hamil ngidam ingin tau berapa jumlah kata di dalam koran tersebut. Mendengar hal tersebut pak mistari mencoba mengitung secara manual tapi selalu lupa, bantu pak Mistari menghitung jumlah kata dalam kalimat dengan membuat sebuah program di dalam Java.
+
+Sample Input 1
+```
+"Jangan pilih Puan Pilpres 2024"
+```
+Sample Output 1
+```
+5
+```
+Sample Input 2
+```
+"Jokowi Presiden Tiga Periode"
+```
+Sample Ouput 2
+```
+4
+```
