@@ -294,3 +294,10 @@ Sample Ouput 2
 ```
 4
 ```
+# TUGAS
+Buatlah program yang meminta pengguna untuk menginputkan kata sandi yang berisi 
+setidaknya dua huruf besar, setidaknya tiga huruf kecil, dan setidaknya satu digit. 
+Tampilkan pesan yang menunjukkan apakah kata sandi itu valid; jika tidak, tampilkan 
+alasan kata sandi tidak valid.
+ 
+Kumpulkan hasil latihan dan tugas di atas. Tambahkan analisa dalam laporan resmi
