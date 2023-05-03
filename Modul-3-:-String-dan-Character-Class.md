@@ -1,2 +1,0 @@
-# Deskripsi String dan Character
-Di dalam bahasa pemgrogram terdapat istilag tipe data. Tipe data sendiri adalah jenis dari data yang diolah (disimpan atau dioperasikan) di dalam sebuah program ketika program tersebut dijalankan. Di dalam java terdapat jenis tipe data primitive yang mana sering kita gunakan seperti `integer`, `float`, `double`, `char`, dan `bolean`. Seperti diketahui bahwa `integer`, `float`, dan `double` menyimpan data numerik maka untuk char dia menyimpan data dengan jenis character tunggal `(simbol, huruf, angka)`. 
