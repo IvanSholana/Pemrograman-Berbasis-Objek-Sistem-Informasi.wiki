@@ -83,6 +83,8 @@ Cara pertama akan memanggil constructor pada nomor 9 dan cara kedua akan memangg
 # String Buffer
 String buffer juga merupakan salah satu class yang dimiliki oleh java yang digunakan untuk mempresentasikan serta mengoperasikan data berbentuk kumpulan character. Perbedaan antara string buffer dengan string biasa ialah string buffer tidak bersifat imutable sehingga dapat dilakukan manipulasi terhadap nilainya. Dikarenakan hal tersebut jugalah ketika kita melihat method yang digunakan terdapat method seperti `append()` dan `delete()` yang dapat digunakan untuk melakukan manipulasi nilai pada String Buffer. 
 
+Kelas StringBuffer dinamakan demikian karena ia bertindak sebagai buffer (penyangga) untuk memanipulasi string. Buffer pada dasarnya adalah suatu area memori yang digunakan untuk menyimpan data sementara sebelum diproses lebih lanjut. Dalam kasus StringBuffer, buffer digunakan untuk menyimpan karakter-karakter string yang sedang diubah atau dimanipulasi sebelum hasil akhirnya disimpan ke dalam suatu variabel.
+
 Terdapat perbedaan dalam mendeklarasikan string buffer dan string biasa. Hal tersebut dikarenakan jumlah constructor yang berbeda antara class string buffer dan string biasa, salah satu cara untuk mendeklarasikan string buffer yaitu:
 ```Java
 StringBuffer str = new StringBuffer("Hallo World");
@@ -106,6 +108,38 @@ Output:
 Hallo World
 Hallo WorldApakabar?
 dApakabar?
+```
+# String Builder
+String Builder adalah salah satu jenis class lain yang digunakan untuk melakukan pengolahan data string atau kumpulan char di dalam pemgrograman Java. Sama seperti string buffer, string builder juga bersifat mutable atau dapat diubah ubah nilainya tanpa membuat objek string baru. Lalu perbedannya apa dengan string buffer? Terdapat beberapa perbedaan antara string builder dengan string buffer yaitu string builder dalam lingkup Multithreading (melakukan beberapa tugas secara bersamaan, sehingga meningkatkan efisiensi dan kinerja program).
+
+Untuk mendeklarasikan `String Builder` dapat dilakukan dengan cara yang sama dengan class lain yaitu sebagai berikut:
+```Java
+StringBuffer str = new StringBuffer("Hallo World");
+```
+Sama dengan class sebelum sebelumnya, string builder juga memiliki beberapa constructor seperti:
+1. StringBuilder(): Konstruktor ini membuat instance StringBuilder dengan kapasitas awal 16 karakter dan tanpa nilai awal.
+2. StringBuilder(int capacity): Konstruktor ini membuat instance StringBuilder dengan kapasitas awal yang ditentukan oleh argumen capacity dan tanpa nilai awal.
+3. StringBuilder(String str): Konstruktor ini membuat instance StringBuilder dengan kapasitas awal yang cukup untuk menampung nilai awal yang diberikan oleh argumen str.
+
+Karena bersifat mutable maka string builder memiliki method - method yang dapat digunakan untuk memanipulasi nilai dari string tersebut. Contoh:
+1. append(): Metode ini digunakan untuk menambahkan nilai (berupa tipe data apapun) ke akhir StringBuilder.
+2. insert(): Metode ini digunakan untuk menyisipkan nilai (berupa tipe data apapun) ke dalam StringBuilder pada posisi tertentu.
+3. delete(): Metode ini digunakan untuk menghapus karakter atau substring tertentu dari StringBuilder.
+4. deleteCharAt(): Metode ini digunakan untuk menghapus karakter pada indeks tertentu dari StringBuilder.
+5. replace(): Metode ini digunakan untuk mengganti karakter atau substring tertentu dengan nilai baru pada StringBuilder.
+6. substring(): Metode ini digunakan untuk mengambil substring dari StringBuilder pada indeks tertentu.
+7. reverse(): Metode ini digunakan untuk membalik urutan karakter dalam StringBuilder.
+
+Percobaan:
+```Java
+StringBuffer str = new StringBuffer("Hallo World");
+str.append("You're My World");
+str.insert("Hallo World".length(),", ");
+str.replace(0,5,"Hello");
+System.out.println(str.substring(6));
+str = str.reverse();
+str.deleteCharAt(0);
+System.out.println(str);
 ```
 # Percobaan
 ## Percobaan 1
