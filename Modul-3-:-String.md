@@ -114,7 +114,7 @@ String Builder adalah salah satu jenis class lain yang digunakan untuk melakukan
 
 Untuk mendeklarasikan `String Builder` dapat dilakukan dengan cara yang sama dengan class lain yaitu sebagai berikut:
 ```Java
-StringBuffer str = new StringBuffer("Hallo World");
+StringBuilder str = new StringBuilder("Hello World");
 ```
 Sama dengan class sebelum sebelumnya, string builder juga memiliki beberapa constructor seperti:
 1. StringBuilder(): Konstruktor ini membuat instance StringBuilder dengan kapasitas awal 16 karakter dan tanpa nilai awal.
@@ -132,7 +132,7 @@ Karena bersifat mutable maka string builder memiliki method - method yang dapat 
 
 Percobaan:
 ```Java
-StringBuffer str = new StringBuffer("Hallo World");
+StringBuilder str = new StringBuilder("Hello World");
 str.append("You're My World");
 str.insert("Hallo World".length(),", ");
 str.replace(0,5,"Hello");
