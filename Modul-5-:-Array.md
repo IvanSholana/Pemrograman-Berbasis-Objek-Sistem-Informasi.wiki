@@ -62,5 +62,19 @@ Array Multidimensi adalah bentuk lanjutan dari array. Array yang sebelumnya kita
 
 Dapat dilihat pada gambar di atas adalah visualisasi dari array 2 dimensi. Adapun untuk mendeklarasikan array 2 dimensi dapat dilihat kode program berikut ini:
 ```java
-
+int[][] myArray = { {1,2,3,4,5},
+                    {6,7,8,9,10}};
 ```
+Dapat dilihat perbedaan dari jumlah `[]` dan pemberian nilainya. Kemudian karena pada baris dan kolom terdapat indeks maka untuk mengakses nilainya juga diperlukan nilai kedua indeks tersebut. Contoh:
+```Java
+int[][] myArray = { {1,2,3,4,5},
+                     {6,7,8,9,10}};
+System.out.println(myArray[0][1]);
+System.out.println(myArray[1][0]);
+```
+Output:
+```
+2
+6
+```
+Sama seperti sebelumnya, nilai dari indeks juga dimulai dari 0 untuk indeks pertama adalah indeks dari baris dan indeks kedua adalah indeks dari kolom array.
