@@ -77,4 +77,22 @@ Output:
 2
 6
 ```
-Sama seperti sebelumnya, nilai dari indeks juga dimulai dari 0 untuk indeks pertama adalah indeks dari baris dan indeks kedua adalah indeks dari kolom array.
+Sama seperti sebelumnya, nilai dari indeks juga dimulai dari 0 untuk indeks pertama adalah indeks dari baris dan indeks kedua adalah indeks dari kolom array. Adapun biasanya pengaksesan nilai terhadap array multidimensi dilakukan dengan menggunakan looping seperti contoh di bawah ini:
+```Java
+int[][] myArray = {{1,2,3,4,5},
+                   {6,7,8,9,10},
+                   {11,12,13,14,15}};
+
+for(int a = 0; a < 3; a++){
+   for(int b = 0; b < 5; b++){
+       System.out.printf("%d ",myArray[a][b]);
+   }
+       System.out.println();
+}
+```
+Output:
+```
+1 2 3 4 5 
+6 7 8 9 10 
+11 12 13 14 15 
+```
