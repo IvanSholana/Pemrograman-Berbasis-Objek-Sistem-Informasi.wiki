@@ -22,7 +22,8 @@ public class manusia{
      // struktur manusia
 }
 ```
-Adapun untuk membuat nama dari class diusahakan menggunakan nama yang mewakili objek tersebut, misal jangan menggunakan nama class pacar untuk objek yang sudah jadi mantan😭. Adapun untuk modifier sendiri akan kita pelajari pada pertemuan - pertemuan berikutnya.
+Adapun untuk membuat nama dari class diusahakan menggunakan nama yang mewakili objek tersebut, misal jangan menggunakan nama class pacar untuk objek yang sudah jadi mantan😭lololoh ga bahaya ta? Adapun untuk modifier sendiri akan kita pelajari pada pertemuan - pertemuan berikutnya.
+
 ## Object
 `Object` merupakan produk dari class atau entitas yang dibentuk dengan membawa ciri dan kemampuan dari class. Object dapat dideklarasikan berulangkali dengan setiap object yang dideklarasikan tersebut membawa sifat dan ciri yang sama. Adapun untuk mendeklarasikan object dapat dilihat pada contoh berikut:
 ```java
@@ -54,3 +55,18 @@ class Manusia{
 }
 ```
 Dapat dilihat pada contoh di atas terdapat sebuah class dengan nama Manusia dan class tersebut memiliki 3 buah atribute yaitu `Nama`, `Umur`, dan `Gender` dengan jenis tipe data yang berbeda beda per atributenya. Dengan begitu melalui object dan class kita dapat menyimpan 3 jenis data yang berbeda sekaligus dalam satu buah class dan akan dapat dibawa oleh banyak object.
+
+Adapun untuk memberikan nilai/data pada atribute atribute tersebut dapat dilakukan dengan cara berikut:
+```Java
+Manusia Jokowi = new Manusia();
+
+Jokowi.Nama = "Joko Widodo";
+Jokowi.Umur = 61;
+Jokowi.Gender = 'L';
+```
+Dapat dilihat untuk memberikan nilainya dapat dilakukan dengan `NamObject.Atribute = Value`. 
+
+## Method
+`Method`adalah kemampuan yang dimiliki atau suatu yang dapat dilakukan oleh suatu class. Kemampuan tersebut digunakan untuk melakukan pengaksesan dan manipulasi terhadap nilai atribute. Kemampuan ini dilakukan melalui berupa fungsi yang dideklarasikan di dalam class. Karena merupakan sauatu fungsi maka method dapat mengembalikan suatu nilai melalui return valuenya.
+
+
