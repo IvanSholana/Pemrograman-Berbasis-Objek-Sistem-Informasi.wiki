@@ -64,9 +64,46 @@ Jokowi.Nama = "Joko Widodo";
 Jokowi.Umur = 61;
 Jokowi.Gender = 'L';
 ```
-Dapat dilihat untuk memberikan nilainya dapat dilakukan dengan `NamObject.Atribute = Value`. 
+Dapat dilihat untuk memberikan nilainya dapat dilakukan dengan `NamObject.Atribute = Value`. Selain itu untuk mengakses nilainya juga cukup sederhana, yaitu:
+```java
+System.out.println(Jokowi.Nama);
+```
+Tinggal gunakan `Nama_Object.Nama_Atribute` maka kita dapat mendapatkan nilai yang tersimpan di dalam atribute tersebut.
 
 ## Method
-`Method`adalah kemampuan yang dimiliki atau suatu yang dapat dilakukan oleh suatu class. Kemampuan tersebut digunakan untuk melakukan pengaksesan dan manipulasi terhadap nilai atribute. Kemampuan ini dilakukan melalui berupa fungsi yang dideklarasikan di dalam class. Karena merupakan sauatu fungsi maka method dapat mengembalikan suatu nilai melalui return valuenya.
+`Method`adalah kemampuan yang dimiliki atau suatu yang dapat dilakukan oleh suatu class. Kemampuan tersebut digunakan untuk melakukan pengaksesan dan manipulasi terhadap nilai atribute. Kemampuan ini dilakukan melalui berupa fungsi yang dideklarasikan di dalam class. Karena merupakan sauatu fungsi maka method dapat mengembalikan suatu nilai melalui return valuenya. Untuk mendeklarasikan suatu method maka cukup deklarasikan suatu fungsi biasa di dalam classnya. Contoh:
+```java
+class Nama_Kelas{
+    tipe_data nama_atribute;
+    <modifier> void nama_method(){
+         // statement
+    }
+}
+```
+Contoh:
+```java
+class manusia{
+    String Nama;
+    int Umur;
+    char Gender;
 
+    public void tampilkan_nama(String Nama){
+        System.out.println("Hallo Pakde " + Nama);
+    }
+}
+```
+Dapat dilihat pada contoh di atas terdapat sebuah method dengan nama `tampilkan_nama` yang menerima sebuah parameter dan kemudian ditampilkan sebagai output. Untuk menggunakan method tersebut maka cukup lakukan cara berikut:
+```java
+Jokowi.tampilkan_nama(Jokowi.Nama);
+```
+Output:
+```
+Hallo Pakde Joko Widodo
+```
 
+# Class Diagram
+`Class Diagram` merupakan diagram yang memvisualisasikan hubungan antar class dan object di dalam suatu sistem atau struktur PBO. Diagram ini dibuat guna mempermudah pengembang untuk mendesain program sebelum diimplementasikan ke dalam bahasa pemrograman. 
+
+![](https://glints.com/id/lowongan/wp-content/uploads/2021/04/class-diagram-sekolah.png)
+
+Dapat dilihat gambar di atas merupakan contoh dari class diagram. Sebuah class direpresentasikan seperti sebuah tabel yang berisikan atribute dan methodnya. Kemudian dituliskan juga hubungan antar kelas dan aktivitas yang dilakukan antar kelas. Dengan menggunakan class diagram maka akan lebih mudah untuk memahami program yang sedang atau akan dibuat.
