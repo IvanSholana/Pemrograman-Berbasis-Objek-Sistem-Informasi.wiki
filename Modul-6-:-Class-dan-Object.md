@@ -11,7 +11,7 @@ Jika kita lihat pada ilustrasi di atas terdapat beberapa terminologi dari pemgro
 
 ## Class
 Class merupakan blueprint atau template untuk membentuk suatu objek. Dengan memiliki sebuah class maka kita dapat membuat banyak objek atau entitas yang memiliki ciri dan kemampuan yang serupa. Selain itu dengan class maka kita dapat memiliki banyak data dengan berbagai jenis dalam satu objek atau variabel saja. Adapun untuk membuat class dapat dilihat pada contoh di bawah ini:
-```
+```java
 <modifier> class <nama_kelas>{
      // struktur class
 }
@@ -24,4 +24,33 @@ public class manusia{
 ```
 Adapun untuk membuat nama dari class diusahakan menggunakan nama yang mewakili objek tersebut, misal jangan menggunakan nama class pacar untuk objek yang sudah jadi mantan😭. Adapun untuk modifier sendiri akan kita pelajari pada pertemuan - pertemuan berikutnya.
 ## Object
-`Object`
+`Object` merupakan produk dari class atau entitas yang dibentuk dengan membawa ciri dan kemampuan dari class. Object dapat dideklarasikan berulangkali dengan setiap object yang dideklarasikan tersebut membawa sifat dan ciri yang sama. Adapun untuk mendeklarasikan object dapat dilihat pada contoh berikut:
+```java
+Nama_Kelas Variabel_Object = new Nama_Kelas()
+```
+Contoh:
+```java
+Manusia Prabowo = new Manusia();
+Manusia Jokowi = new Manusia();
+```
+Pada contoh di atas dapat dilihat bahwa terdapat 2 object dengan nama **Prabowo** dan **Jokowi** dan keduanya memiliki class yang sama yaitu **Manusia**. Dengan begitu object **Prabowo** dan **Jokowi** meskipun merupakan 2 object yang berbeda tetap akan memiliki ciri - ciri dan kemampuan yang sama.
+
+![](https://awsimages.detik.net.id/community/media/visual/2019/10/11/9b4673db-bcfe-4864-970d-5e2b9c2e2104_169.jpeg?w=700&q=90) 
+
+## Atribute
+`Atrubute` merupakan variabel yang menyimpan data  dan akan dibawa oleh setiap object. Data yang dibawa oleh setiap object akan sesuai dengan data yang dideklarasikan di dalam class object tersebut. Untuk mendeklarasikan atribute dapat dilakukan seperti contoh berikut:
+```java
+class Nama_Kelas{
+    <modifier> tipe_data nama_atribute;
+    <modifier> tipe_data nama_atribute;  
+}
+```
+Contoh:
+```java
+class Manusia{
+    String Nama;
+    int Umur;
+    char Gender;
+}
+```
+Dapat dilihat pada contoh di atas terdapat sebuah class dengan nama Manusia dan class tersebut memiliki 3 buah atribute yaitu `Nama`, `Umur`, dan `Gender` dengan jenis tipe data yang berbeda beda per atributenya. Dengan begitu melalui object dan class kita dapat menyimpan 3 jenis data yang berbeda sekaligus dalam satu buah class dan akan dapat dibawa oleh banyak object.
