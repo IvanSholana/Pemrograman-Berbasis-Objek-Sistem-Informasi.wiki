@@ -6,9 +6,12 @@ Contoh dari pewarisan adalah:
 2. Class ikan merupakan turunan dari class hewan.
 3. Class manajer merupakan turunan dari class pegawai.
 
-Untuk mengimplementasikan 
- 
-Tujuan lain dari pewarisan adalah bentuk perluasan atau pensesifikasian dari class, perluasan tersebut dapat berupa overidding dari perent class atau menambahkan atribut dan menthod baru pada child classnya. 
+Untuk mengimplementasikan konsep turunan tersebut dapat dilakukan dengan menggunakan sintaks berikut:
+```Java
+class ParentClass { statement };
+class ChildClass extends ParentClass { statement };
+```
+Selain mewariskan sifat dari induk ke turunannya, di dalam inheritence juga dapat melakukan modifikasi terdapat struktur turunannya sehingga turunannya dapat memiliki struktur tambahan atau struktur induk yang dimodifikasi yang hal tersebut disebut dengan `overidding` seperti contoh ilustrasi di bawah ini:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/9a4e52f7-8f22-4462-9442-e26702360245)
 
