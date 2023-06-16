@@ -1,9 +1,16 @@
 # Inheritence
 `Intheritence` atau pewarisan merupakan konsep menurunkan sifat dari induk ke anaknya. Dalam OOP, penurunan/pewarisan sifat tersebut dilakukan dalam hal menurunkan isi dari suatu class seperti atribute dan method. Tujuan dari konsep inheritence ini adalah untuk mengurangi redudansi dalam penulisan atribut dan method jika suatu class memiliki atribut dan method yang sama dengan class lain. Dalam `inheritence` class yang menurunkan sifatnya disebut `Parent Class/SuperClass` sedangkan yang menerima pewarisan disebut `Child Class/SubClass`.
+
+Contoh dari pewarisan adalah:
+1. Class mobil merupakan turunan dari class kendaraan.
+2. Class ikan merupakan turunan dari class hewan.
+3. Class manajer merupakan turunan dari class pegawai.
+
+Untuk mengimplementasikan 
  
 Tujuan lain dari pewarisan adalah bentuk perluasan atau pensesifikasian dari class, perluasan tersebut dapat berupa overidding dari perent class atau menambahkan atribut dan menthod baru pada child classnya. 
 
-![](https://cdn-images-1.medium.com/max/1080/1*gRily1Y6mlrOETJeKRgvgw.png)
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/9a4e52f7-8f22-4462-9442-e26702360245)
 
 Pada gambar di atas terdapat class dengan nama Animal, isi dari class tersebut kemudian diwariskan kepada class lain yaitu `Dog` dan `Lion` yang mana Dog dan Lion merupakan bentuk perluasan dari animal dalam hal spesiesnya. Kemudian dapat dilihat pada class Dog dan Lion juga terdapat atributdan method yang tidak dimiliki oleh class Animal, hal tersebut merupakan bentuk perluasan dari class animal yang mana perluasan tersebut menyesuaikan dengan kebutuhan sub classnya.
 
