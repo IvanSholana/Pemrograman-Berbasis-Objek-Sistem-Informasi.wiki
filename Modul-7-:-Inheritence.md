@@ -15,62 +15,49 @@ Selain mewariskan sifat dari induk ke turunannya, di dalam inheritence juga dapa
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/9a4e52f7-8f22-4462-9442-e26702360245)
 
-Pada gambar di atas terdapat class dengan nama Animal, isi dari class tersebut kemudian diwariskan kepada class lain yaitu `Dog` dan `Lion` yang mana Dog dan Lion merupakan bentuk perluasan dari animal dalam hal spesiesnya. Kemudian dapat dilihat pada class Dog dan Lion juga terdapat atributdan method yang tidak dimiliki oleh class Animal, hal tersebut merupakan bentuk perluasan dari class animal yang mana perluasan tersebut menyesuaikan dengan kebutuhan sub classnya.
+Pada gambar di atas terdapat class induk dengan nama Employee dan 2 kelas turunan dengan nama masing masing FullTmeEmployee dan PartTimeEmployee. Kedua kelas turunan tersebut mewarisi seluruh atribute dan method yang dimiliki induknya dan masing masing dari class turunan tersebut memiliki atribute dan method tambahannyaa masing masing yang tidak dimiliki class induk atau parentnya.
 
 Berikut merupakan penerapan inheritence : 
 ``````Java
-package PackageSatu;
-
-class Animal {
-    String Species;
-    Animal(String Species){
-        this.Species = Species;
+class Employee{
+    String name;
+    Date started;
+    public void setName(String name){
+        this.name = name;
     }
-}
 
-class Goat extends Animal{
-    Goat(String Species){
-        super(Species);
-    }
-    void EatVegetable(){
-        System.out.println(Species + "Eat Vegetable");
+    public void setStarted(Date started){
+        this.started = started
     }
 }
 
-class Lion extends Animal{
-    Lion(String Species){
-        super(Species);
-    }
-    void EatMeat(){
-        System.out.println(Species + "Eat Meat");
+class FullTimeEmploye extends Employee{
+    Integer pensiontier;
+    public void setPensiontier(Integer pensiontier){
+        this.pensiontier  = pensiontier;
     }
 }
-``````
-Untuk menerapkan inheritence perlu dituliskan : 
-``````Java
-class subClass extends superClass{
-      Statement;
-}
-``````
-Dengan menggunakan kode program di atas, maka seluruh isi dari superClass juga akan menjadi milik subClass. Kemudian juga terdapat perluasan pad method, yang mana pada class goat terdapat perluasan method dengan nama **EatVagatable** dan pada class lion berupa **EatMeat**. Kedua method tersebut tidak dimiliki oleh superclassnya.
 
-Selain itu pada kode program di atas, juga terdapat keyword `super`. Keyword `super` digunakan ketika melakukan overidding terhadap suatu method, tetapi masih ingin menggunakan bentuk dari method milik parentnya sehingga pada prosess overidding tidak diperlukan penulisan ulang di dalam method subclassnya. 
-``````Java
-class Lion extends Animal{
-    Lion(String Species){
-        super(Species);
-    }
-    void EatMeat(){
-        System.out.println(Species + "Eat Meat");
+class PartTImeEmployee extends Employee{
+    Integer houseworked;
+    public void setHouseworked(Integer houseworked){
+        this.houseworked = houseworked;
     }
 }
 ``````
-Pada kode program di atas terdapat `super(Species)` maksud hal tersebut adalah subclass ingin menjalankan kode program yang sama dengan superclassnya. Pada kode program di atas, `super(Species)` merujuk pada 
-``````Java
-class Animal {
-    String Species;
-    Animal(String Species){
-        this.Species = Species;
+
+Dengan menggunakan kode program di atas, maka seluruh isi dari superClass juga akan menjadi milik subClass. Selain itu, kita perlu berkenalan dengan keyword super. Keyword super digunakan untuk menggunakan isi dari method induknua ketika melakukan overidding sehingga kita tidak perlu menuliskan kembali isi dari method induknya seperti contoh di bawah ini:
+
+```java
+class PartTImeEmployee extends Employee{
+    Integer houseworked;
+    public void setName(String name){
+        super.setName(name);
+        System.out.println("Hello my name :  " + this.name);
+    }
+    public void setHouseworked(Integer houseworked){
+        this.houseworked = houseworked;
     }
 }
-``````
+```
+Pada contoh di atas terdapat contoh peggunakan super pada method setName yang mana melakukan overidding dengan menambahkan output dari nama yang diiskan dan untuk menginputkan namanya diambil dari induknya menggunakan keyword super.
