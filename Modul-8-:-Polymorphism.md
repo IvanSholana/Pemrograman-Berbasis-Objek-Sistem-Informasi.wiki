@@ -7,7 +7,7 @@ Polymorphism adalah sebuah konsep di dalam pemrograman berbasis objek yang beras
 
 Masih bingung?
 
-![](https://media.tenor.com/uEoE0W4-UEoAAAAM/confused-lady-math-lady.gif)
+![calculating-puzzled](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/6f6780bb-3683-40ed-ad28-4ffe3ab72d20)
 
 Jika masih bingung maka mari kita perhatikan kode program di bawah ini:
 
@@ -46,4 +46,7 @@ public class Polymorphsm {
 Pada contoh di atas dapat dilihat terdapat sebuah class parent dengan dua buah class childnya. Kemudian pada bagian main terdapat sebuah array dengan tipe data animal yang menampung object dari class ayam dan buaya. 
 
 Sebagaimana kita ketahui sebuah array hanya dapat menyimpan data dengan tipe data yang sama saja tetapi kenapa pada kasus di atas array dengan tipe data animal dapat menyimpan data dengan tipe data ayam dan data dengan tipe data buaya sekaligus? Nah, hal tersebutlah yang disebut dengan polymorphism. Dengan polymorphism sebuah object terurama object dari class turunan atau child memiliki beberapa bentuk sekaligus. Pada contoh di atas object ayam_1 selain dia memiliki bentuk ayam dia juga memiliki bentuk animal, begitu pula dengan buaya_1 sehingga kemampuan tersebut yang disebut dengan polymorphism atau banyak bentuk.
+
+![mind-blow-galaxy](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/c79b537a-09f5-45d1-955f-80209947006d)
+
 
