@@ -4,4 +4,5 @@ Polymorphism adalah sebuah konsep di dalam pemrograman berbasis objek yang beras
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/312391a1-2850-4b42-9350-80690f051dda)
 
 Masih bingung?
-![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/e85f68b1-8598-4f47-8858-f35c455bffd3)
+
+![](https://tenor.com/9KmT.gif)
