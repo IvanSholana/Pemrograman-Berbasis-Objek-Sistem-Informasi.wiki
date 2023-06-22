@@ -11,5 +11,39 @@ Masih bingung?
 
 Jika masih bingung maka mari kita perhatikan kode program di bawah ini:
 
+```Java
+class animal{
+    public void suara(){
+        System.out.println("brrrrr");
+    }
+}
 
+class ayam extends animal{
+    public void suara(){
+        System.out.println("kukuruyuk");
+    }
+}
+
+class buaya extends animal{
+    public void suara(){
+        System.out.println("aku kalau ngechat kamu ada yang marah ga?");
+    }
+}
+
+public class Polymorphsm {
+    public static void main(String[] args) {
+
+        ayam ayam_1 = new ayam();
+        buaya buaya_1 = new buaya();
+
+        animal[] kandang = {ayam_1,buaya_1};
+        kandang[0].suara();
+        kandang[1].suara();
+    }
+}
+
+```
+Pada contoh di atas dapat dilihat terdapat sebuah class parent dengan dua buah class childnya. Kemudian pada bagian main terdapat sebuah array dengan tipe data animal yang menampung object dari class ayam dan buaya. 
+
+Sebagaimana kita ketahui sebuah array hanya dapat menyimpan data dengan tipe data yang sama saja tetapi kenapa pada kasus di atas array dengan tipe data animal dapat menyimpan data dengan tipe data ayam dan data dengan tipe data buaya sekaligus? Nah, hal tersebutlah yang disebut dengan polymorphism. Dengan polymorphism sebuah object terurama object dari class turunan atau child memiliki beberapa bentuk sekaligus. Pada contoh di atas object ayam_1 selain dia memiliki bentuk ayam dia juga memiliki bentuk animal, begitu pula dengan buaya_1 sehingga kemampuan tersebut yang disebut dengan polymorphism atau banyak bentuk.
 
