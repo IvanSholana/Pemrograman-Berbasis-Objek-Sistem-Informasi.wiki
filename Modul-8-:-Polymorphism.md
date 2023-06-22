@@ -49,4 +49,5 @@ Sebagaimana kita ketahui sebuah array hanya dapat menyimpan data dengan tipe dat
 
 ![mind-blow-galaxy](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/c79b537a-09f5-45d1-955f-80209947006d)
 
+# Jenis - Jenis Polymorphism
 
