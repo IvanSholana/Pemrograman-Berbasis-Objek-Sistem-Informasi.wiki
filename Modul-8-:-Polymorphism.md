@@ -172,3 +172,11 @@ public class Polymorphsm {
 ```
 
 Implementasi dari konsep di atas biasanya diimplementasikan di dalam pemilihan karakter dalam sebuah game seperti di bawah ini:
+
+![SuperMarioAdvanceGbaGIF](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/91b0241d-d896-4a38-9327-f82a1ec250fa)
+
+Dalam contoh di atas kita tidak mengetahui character dari class apa yang akan kita implementasikan ke dalam object character kita, untuk itu dapat digunakan konsep dynamic polymorphism terhadap kasus tersebut.
+
+Selesai!!!
+
+![WeBareBearsIceBearGIF](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/c6e495a3-ee6b-41c8-9a86-aae68d8621fc)
