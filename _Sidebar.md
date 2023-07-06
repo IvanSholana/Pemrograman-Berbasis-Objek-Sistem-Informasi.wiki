@@ -3,3 +3,6 @@
 * [Modul 4 : String Builder](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-3-:-String)
 * [Modul 5 : Array](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-5-:-Array)
 * [Modul 6 : Object dan Class](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-6-:-Class-dan-Object)
+* [Modul 7 : Encapsulasi](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-7-:-Encapsulasi,-Setter,-Getter)
+* [Modul 8 : Inheritence](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-8-:-Inheritence)
+* [Modul 9 : Polymorphism](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/wiki/Modul-8-%3A-Polymorphism/_edit)
