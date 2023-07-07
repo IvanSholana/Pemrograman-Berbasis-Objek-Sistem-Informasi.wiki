@@ -101,3 +101,27 @@ public class exception {
 }
 ```
 Pada contoh di atas menunjukkan penggunaan throws untuk mengiformasikan bahwa fungsi hitung memiliki kemungkinan error yang terjadi yang mana harus dihandle oleh pemanggil method tersebut yang mana pada contoh di atas telah dihandle menggunakan `try-cath`. 
+# Membaut Error
+Selain menggunakan error yang sudah disediakan kita juga dapat membuat error kita sendiri mengikuti kebutuhan dari program. Untuk melakukan hal tersebut dapat dilakukan dengan membuat sebuah subclass dari class extends dan mendeklarasikan object classnya. Untuk lebih jelasnnya dapat dilihat pada contoh berikut:
+```Java
+import java.util.Scanner;
+class UmurError extends Exception{
+    UmurError(String Massage){
+        super(Massage);
+    }
+}
+
+public class exception {
+    public static void main(String[] args) throws ArithmeticException {
+    try {
+        int x = 5;
+        if(x == 5){
+            throw new UmurError("Umur tidak boleh lebih dari 5");
+        }
+    }catch (Exception e){
+        System.out.println(e.getMessage());
+    }
+    }
+}
+```
+Pada contoh di atas kita membuat sebuah exception baru dengan nama exception UmurError dan pesan `"Umur tidak boleh lebih dari 5"` yang mana kita kombinasikan dengan throw yang mengartikan bahwa jika nilai `x = 5` maka akan dianggap error dan akan dihandle. 
