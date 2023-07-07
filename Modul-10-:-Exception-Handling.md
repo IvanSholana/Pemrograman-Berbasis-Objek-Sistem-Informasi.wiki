@@ -100,4 +100,4 @@ public class exception {
     }
 }
 ```
-Pada contoh di atas menunjukkan penggunaan throws
+Pada contoh di atas menunjukkan penggunaan throws untuk mengiformasikan bahwa fungsi hitung memiliki kemungkinan error yang terjadi yang mana harus dihandle oleh pemanggil method tersebut yang mana pada contoh di atas telah dihandle menggunakan `try-cath`. 
