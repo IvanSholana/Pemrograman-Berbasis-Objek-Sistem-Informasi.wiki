@@ -43,4 +43,61 @@ hello world
 ```
 Dapat dilihat pada contoh di atas bahwa output `hello world` akan dioutputkan meskipun terjadi error pada bagian sebelumnya. Hal tersebut menandakan bahwa program tetap berjalan meskipun terjadi error. Hal tersebutlah yang disebut dengan `Exception Handling`. 
 ## Finally
-`Finally` merupakan keyword yang dapat kita gunakan untuk menjalankan 
+`Finally` merupakan keyword yang dapat kita gunakan untuk menjalankan suatu statement setelah try-cath terjadi. 
+Contoh:
+```Java
+import java.util.Scanner;
+
+public class exception {
+    public static void main(String[] args) throws ArithmeticException {
+        try {
+            System.out.println(1 / 0);
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }finally {
+            System.out.println("hello world");
+        }
+    }
+}
+```
+Pada contoh di atas statement `hello world` akan dijalankan setelah proses `try-catch` dilakukan terlepas apakah ada error yang terjadi atau tidak. 
+## Throw dan Throws
+Selain beberapa keyword di atas terdapat juga keyword `throw` dan `throws` yang mana memiliki kegunaan masing - masing. Adapun untuk throw adalah keyword yang digunakan untuk melakukan menjalankan exception handling terhadap suatu kondisi yang kita tentukan sendiri. Sebagai contoh seperti berikut:
+```Java
+import java.util.Scanner;
+
+public class exception {
+    public static void main(String[] args) throws ArithmeticException {
+        try {
+            int x = 5;
+            if(x == 5){
+                throw new Exception("Error mzzzz!!!");
+            }
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
+```
+Ketika dijalankan maka output yang akan diberikan oleh program adalah sebagai berikut:
+```
+Error mzzzz!!!
+```
+Dapat dilihat dari output di atas bahwa x dengan nilai 5 maka akan dianggap error sehingga catch akan dijalankan. Hal tersebut menunjukkan bahwa throw merupakan keyword yang digunakan untuk menentukkan suatu kondisi sebagai error. Selain throw juga terdapat `throws`, berbeda dengan throw tujuan dari throws adalah memberikan informasi bahwa sebuah method memiliki kemungkinan terjadinya error sehingga perlu dilakukan error handling pada pemanggil method. Untuk contoh penggunannya dapat dilihat pada contoh berikut ini:
+```Java
+import java.util.Scanner;
+
+public class exception {
+    public static void main(String[] args) throws ArithmeticException {
+        try {
+            int x = hitung(1,0);
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+    }
+    public static int hitung(int x, int y) throws ArithmeticException{
+        return x / y;
+    }
+}
+```
+Pada contoh di atas menunjukkan penggunaan throws
