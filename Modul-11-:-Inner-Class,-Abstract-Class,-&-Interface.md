@@ -12,4 +12,11 @@ class induk{
 }
 ```
 
-Dapat dilihat pada contoh di atas kita mencoba mendeklarasikan inner clas dengan nama
+Dapat dilihat pada contoh di atas kita mencoba mendeklarasikan inner class dengan nama anak di dalam class induk. Dengan demikian class anak dapat menggunakan seluruh atribute yang dimiliki oleh outer classnya. Namun, terdapat sedikir perbedaan mengenai cara penggunaan dan cara pendeklarasiannya. Untuk mendeklarasikan inner class non static maka kita perlu mendeklarasikannya melalui object dari outer classnya. Perhatikan cara berikut ini:
+
+```Java
+induk induk_1 = new induk();
+induk.anak anak_1 = induk_1.new anak();
+```
+
+Kode di atas meruoajab 
