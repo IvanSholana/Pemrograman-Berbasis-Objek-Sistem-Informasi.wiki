@@ -19,4 +19,4 @@ induk induk_1 = new induk();
 induk.anak anak_1 = induk_1.new anak();
 ```
 
-Kode di atas meruoajab 
+Kode di atas merupakan cara kita untuk mendeklarasikan object `anak_1` dari inner class object `induk_1`. Lalu bagaimana jika kita ingin menggunakan value atribute outer di dalam inner class, perhatikan 
