@@ -19,4 +19,23 @@ induk induk_1 = new induk();
 induk.anak anak_1 = induk_1.new anak();
 ```
 
-Kode di atas merupakan cara kita untuk mendeklarasikan object `anak_1` dari inner class object `induk_1`. Lalu bagaimana jika kita ingin menggunakan value atribute outer di dalam inner class, perhatikan 
+Kode di atas merupakan cara kita untuk mendeklarasikan object `anak_1` dari inner class object `induk_1`. Lalu bagaimana jika kita ingin menggunakan value atribute outer di dalam inner class, perhatikan contoh berikut:
+
+```Java
+class anak extends induk{
+        public String sekolah;
+        public void show(){
+            System.out.printf("Hello : %s",induk.this.Nama);
+   }
+}
+```
+
+Untuk menggunakan value dari atribute outer di dalam inner kita perlu memanggil class outernya terlebih dahulu dan diikuti dengan this kemudian nama dari atributenya karena inner class tidak memiliki atribute tetapi dapat menggunakan value dari atributenya yang mana ini berbeda dengan inheritence.
+
+```Java
+class anak {
+        public void show(){
+            System.out.printf("Hello : %s",induk.this.Nama);
+        }
+    }
+```
