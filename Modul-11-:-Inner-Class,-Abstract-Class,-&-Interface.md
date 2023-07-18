@@ -93,3 +93,23 @@ public class innerclass {
 ```
 
 Namun, dengan cara di atas semua atribute milik outer yang tidak static tidak dapat digunakan oleh inner classnya. Jika ingin digunakan maka perlu merubahnya menjadi static atribute terlebih dahulu.
+
+# Abstract Class
+Pada pembahasan berikutnya kita akan membahas mengenai `abstract class` yaitu class yang bersifat abstrak. Dengan sifat abstrak tersebut, abstract class memiliki kemampuan untuk tidak dapat diakses selain melalui turunannya sehingga dengan begitu kita tidak dapat menggunakan atribute atau method yang dimiliki oleh class abstract secara langsung. Untuk mendeklarasikan class abstract cukup mudah, hanya dengan menambahkan keyword `abstract` di depan class maka class tersebut akan menjadi class abstract. Berikut cara kita mendeklarasikan abstract class:
+
+```Java
+abstract class induk{
+    String nama,kelas;
+    int usia;
+}
+
+class anak extends induk{
+    anak(String Nama, String kelas, int usia){
+        this.nama = Nama;
+        this.kelas = kelas;
+        this.usia = usia;
+    }
+}
+```
+
+Dengan kode di atas kita tidak dapat membuat object dari class induk tetapi dapat menggunakan atribute - atribute di class induk melalui object class anak. Tujuan dari abstract class ini sendiri adalah untuk membuat kerangka kerja terhadap class class turunannya.
