@@ -68,3 +68,28 @@ public class innerclass {
 }
 ```
 
+# Static Inner Class
+Jika sebelumnya class bergantung pada object maka dengan menggunakan static inner class akan bergantung pada classnya. Maksud dari bergantung kepada class itu seperti apa? mari perhatikan contoh berikut:
+
+```Java
+class induk{
+    private int angka;
+    public String Nama;
+
+    static class anak {
+        public void show(){
+
+            System.out.print("Hello");
+        }
+    }
+}
+
+public class innerclass {
+    public static void main(String[] args) {
+        induk induk_1 = new induk();
+        induk.anak anak_1 = new induk.anak();
+    }
+}
+```
+
+Namun, dengan cara di atas semua atribute milik outer yang tidak static tidak dapat digunakan oleh inner classnya. Jika ingin digunakan maka perlu merubahnya menjadi static atribute terlebih dahulu.
