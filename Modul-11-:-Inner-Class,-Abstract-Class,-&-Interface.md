@@ -30,12 +30,13 @@ class anak extends induk{
 }
 ```
 
-Untuk menggunakan value dari atribute outer di dalam inner kita perlu memanggil class outernya terlebih dahulu dan diikuti dengan this kemudian nama dari atributenya karena inner class tidak memiliki atribute tetapi dapat menggunakan value dari atributenya yang mana ini berbeda dengan inheritence.
+Untuk menggunakan value dari atribute outer di dalam inner kita perlu memanggil class outernya terlebih dahulu dan diikuti dengan this kemudian nama dari atributenya karena inner class tidak memiliki atribute tetapi dapat menggunakan value dari atributenya yang mana ini berbeda dengan inheritence sehingga kita perlu membuat atribute inner class sendiri.
 
 ```Java
 class anak {
         public void show(){
             System.out.printf("Hello : %s",induk.this.Nama);
         }
-    }
+}
 ```
+
