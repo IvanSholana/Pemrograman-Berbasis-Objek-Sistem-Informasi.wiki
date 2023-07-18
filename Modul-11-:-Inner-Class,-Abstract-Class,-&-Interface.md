@@ -113,3 +113,44 @@ class anak extends induk{
 ```
 
 Dengan kode di atas kita tidak dapat membuat object dari class induk tetapi dapat menggunakan atribute - atribute di class induk melalui object class anak. Tujuan dari abstract class ini sendiri adalah untuk membuat kerangka kerja terhadap class class turunannya.
+
+# Interface
+`Interface` merupakan sebuah mekanisme untuk membuat aturan blue print yang mana memaksa sebuah class yang mengimplementasikan interface untuk memiliki seluruh method yang dimuat oleh interface. Interface sendiri berisi `abstract method` yang tidak memiliki body atau isi methodnya. Adapun untuk membuat interface sangatlah mudah. Perhatikan contoh berikut:
+
+```Java
+interface Terbang{
+    void terbang();
+}
+
+interface Berenang{
+    void berenang();
+}
+
+class Burung implements Terbang,Berenang{
+    String Nama;
+    Burung(String Nama){
+        this.Nama = Nama;
+    }
+
+    @Override
+    public void terbang() {
+        System.out.printf("%s terbang\n",this.Nama);
+    }
+
+    @Override
+    public void berenang() {
+        System.out.printf("%s berenang\n",this.Nama);
+    }
+}
+
+
+public class innerclass {
+    public static void main(String[] args) {
+        Burung burung_1 = new Burung("pipit");
+        burung_1.berenang();
+        burung_1.terbang();
+    }
+}
+```
+
+Pada contoh di atas terdapat sebuah class dengan nama Burung yang mengimplementasikan interface terbang dan berenang sehingga dengan begitu class Burung wajib mengimplementasikan atau memiliki method yang terdapat di dalam kedua interface tersebut. Jika tidak maka program akan error.
