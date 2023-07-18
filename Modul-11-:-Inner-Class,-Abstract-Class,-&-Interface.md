@@ -39,4 +39,32 @@ class anak {
         }
 }
 ```
+Selain cara pendeklarasian di atas kita juga dapat mendeklarasikan inner class di dalam sebuah method. Berikut contohnya:
+
+```Java
+class induk{
+    private int angka;
+    public String Nama;
+
+       class anak {
+        public void show(){
+
+            System.out.printf("Hello : %s",induk.this.angka);
+        }
+    }
+    public anak createanak()
+    {
+        anak anak_1 = new anak();
+        return anak_1;
+    }
+}
+
+public class innerclass {
+    public static void main(String[] args) {
+        induk induk_1 = new induk();
+        induk.anak anak_1 =  induk_1.createanak();
+        anak_1.show();
+    }
+}
+```
 
