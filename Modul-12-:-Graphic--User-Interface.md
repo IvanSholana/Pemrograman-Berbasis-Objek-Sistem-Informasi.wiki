@@ -46,3 +46,20 @@ frame.add(panel);
 Adapun hasil dari penggabungan panel dan frame akan seperti tampilan berikut ini:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/87982f03-5a4f-49a6-aea0-28bcd2cc5629)
+
+## Membuat Konten dengan JLabel
+`JLabel` adalah salah satu komponen GUI (Graphical User Interface) dalam Java Swing yang digunakan untuk menampilkan teks atau gambar secara statis di dalam antarmuka pengguna. Komponen ini berfungsi sebagai label atau keterangan yang memberikan informasi tambahan tentang elemen-elemen lain dalam antarmuka pengguna. Adapun untuk membuat label dengan JLabel adalah sebagai berikut:
+
+```Java
+class Label{
+    JLabel label = new JLabel();
+    Label(){
+        label.setText("Hi SI - 05 - 02"); // Melakukan pemberian text pada label
+    }
+}
+```
+
+Adapun untuk menampilkannya ke dalam aplikasi kita dapat meletakkannya di dalam panel atau framenya secara langsung dengan method `add`. Adapun jika kita meletakkan label di dalam panel di kode program sebelumnya hasilnya akan menjadi seperti berikut:
+
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/4e04512d-3ec5-410b-a346-f87f6fb5ad26)
+
