@@ -7,14 +7,14 @@ GUI (Graphical User Interface) di Java adalah antarmuka pengguna yang interaktif
 `JFrame` adalah sebuah kelas dalam Java yang termasuk dalam paket `javax.swing`. Lebih tepatnya, JFrame adalah kelas utama untuk membuat jendela (window) dalam pembuatan aplikasi GUI menggunakan Java Swing. Adapun sebagai class Jframe artinya dapat dideklarasikan objeknya serta memiliki method dan atribute untuk membentuk objek `frame/window/jendela` yang kita inginkan. Adapun untuk menyusun atribute - atribute milik frame akan dilakukan melalui method setter dari `Jframe` seperti : setTitle, setDefaultCloseOperation, setResizable, setSize, setVisible. Perhatikan contoh berikut:
 
 ```Java
-class frame{
-    frame(){
-        JFrame frame = new JFrame(); // Deklarasi objek frame (Window)
-        frame.setTitle("Praktikum Terakhir"); // Memberikan nama window
-        frame.setSize(500,500); // Mengatur nilai lebar dan tinggi Window
-        frame.setResizable(false); // Mengatur apakah ukuran window dapat diubah atau tidak
-        frame.setVisible(true); // Mengatur apakah window ditampilkan atau tidak
-        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // Mengatur aksi window setelah diclose
+class Frame extends JFrame{
+    Frame(){
+        setTitle("Praktikum Terakhir"); // Memberikan Nama Window
+        setSize(500,500); // Mengatur nilai lebar dan tinggi Window
+        setLayout(null);
+        setResizable(false); // Mengatur apakah ukuran window dapat diubah atau tidak
+        setVisible(true); // Mengatur apakah window ditampilkan atau tidak
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // Mengatur aksi window setelah diclose
     }
 }
 ```
