@@ -42,3 +42,7 @@ Dalam kode di atas kita akan membuat sebuah container dengan warna, posisi, dan 
 ```Java
 frame.add(panel);
 ```
+
+Adapun hasil dari penggabungan panel dan frame akan seperti tampilan berikut ini:
+
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/87982f03-5a4f-49a6-aea0-28bcd2cc5629)
