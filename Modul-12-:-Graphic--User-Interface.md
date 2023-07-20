@@ -63,3 +63,58 @@ Adapun untuk menampilkannya ke dalam aplikasi kita dapat meletakkannya di dalam 
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/4e04512d-3ec5-410b-a346-f87f6fb5ad26)
 
+# Menata Component dengan Layout Manager
+Layout manager adalah mekanisme dalam Java Swing yang digunakan untuk mengatur tata letak (penempatan dan tampilan) dari komponen-komponen GUI di dalam container, seperti JFrame atau JPanel. Layout manager bertanggung jawab untuk menentukan bagaimana komponen-komponen tersebut ditempatkan dan diatur dalam suatu area tertentu. Layout manager menyediakan cara yang lebih fleksibel dan responsif untuk mengatur tata letak komponen dalam container. Beberapa layout manager yang umum digunakan dalam Java Swing antara lain:
+
+## Border Layout
+BorderLayout adalah salah satu layout manager dalam Java Swing yang digunakan untuk mengatur tata letak komponen-komponen GUI dalam lima area yang berbeda: NORTH, SOUTH, EAST, WEST, dan CENTER. Setiap area dapat berisi satu komponen, kecuali area CENTER yang dapat menampung satu komponen secara penuh dan mengisi sisa ruang yang tersedia. Adapun penampilan dari Border Layout adalah sebagai berikut:
+
+![](https://static.javatpoint.com/core/images/javaborderlayout.jpg)
+
+Untuk mengimplementasikannya perhatikan contoh berikut:
+```Java
+import javax.swing.*;
+import java.awt.*;
+
+public class BorderLayoutExample {
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            JFrame frame = new JFrame("Contoh BorderLayout");
+            frame.setSize(600, 400);
+            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+            // Panel-panel untuk setiap area
+            JPanel panelNorth = new JPanel();
+            panelNorth.setBackground(Color.RED);
+            JPanel panelSouth = new JPanel();
+            panelSouth.setBackground(Color.BLUE);
+            JPanel panelEast = new JPanel();
+            panelEast.setBackground(Color.GREEN);
+            JPanel panelWest = new JPanel();
+            panelWest.setBackground(Color.YELLOW);
+
+            // Menambahkan konten ke dalam panel-panel
+            panelNorth.add(new JLabel("Panel NORTH"));
+            panelSouth.add(new JLabel("Panel SOUTH"));
+            panelEast.add(new JLabel("Panel EAST"));
+            panelWest.add(new JLabel("Panel WEST"));
+
+            // Mengatur layout BorderLayout pada frame utama
+            frame.setLayout(new BorderLayout());
+
+            // Menambahkan panel-panel ke dalam area-area BorderLayout
+            frame.add(panelNorth, BorderLayout.NORTH);
+            frame.add(panelSouth, BorderLayout.SOUTH);
+            frame.add(panelEast, BorderLayout.EAST);
+            frame.add(panelWest, BorderLayout.WEST);
+
+            frame.setVisible(true);
+        });
+    }
+}
+```
+
+Adapun hasil dari kode di atas akan sebagai berikut:
+
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/4670d5d6-c414-46f0-9c41-da3c50ce2110)
+
