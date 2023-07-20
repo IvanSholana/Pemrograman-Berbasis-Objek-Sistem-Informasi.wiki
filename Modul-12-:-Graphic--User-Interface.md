@@ -118,3 +118,92 @@ Adapun hasil dari kode di atas akan sebagai berikut:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/4670d5d6-c414-46f0-9c41-da3c50ce2110)
 
+## Flow Layout
+FlowLayout adalah salah satu layout manager dalam Java Swing yang digunakan untuk mengatur tata letak komponen-komponen GUI secara berurutan dalam satu baris. Jika ruang pada baris tersebut tidak mencukupi untuk menampung semua komponen, komponen-komponen berikutnya akan dipindahkan ke baris berikutnya.
+
+```Java
+package gui;
+
+import javax.swing.*;
+import java.awt.*;
+
+public class FlowLayoutExample {
+    public static void main(String[] args) {
+
+            JFrame frame = new JFrame("Contoh FlowLayout");
+            frame.setSize(300, 200);
+            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+            // JPanel dengan layout FlowLayout dan penyejajaran tengah-tengah
+            JPanel panel = new JPanel(new FlowLayout(FlowLayout.CENTER, 10, 20));
+            // Penyejajaran horizontal dan vertikal adalah FlowLayout.CENTER
+            // Batas horizontal adalah 10 piksel, batas vertikal adalah 20 piksel
+
+            // Menambahkan komponen-komponen ke dalam panel
+            panel.add(new JButton("Tombol 1"));
+            panel.add(new JButton("Tombol 2"));
+            panel.add(new JButton("Tombol 3"));
+
+            frame.add(panel);
+            frame.setVisible(true);
+
+    }
+}
+
+Adapun output dari kode di atas adalah sebagai berikut:
+
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/5bf84a40-9579-4672-9fb8-e99112ebcab2)
+
+```
+
+## Grid Layout
+GridLayout adalah salah satu layout manager dalam Java Swing yang digunakan untuk mengatur tata letak komponen-komponen GUI dalam bentuk grid atau tabel dengan jumlah baris dan kolom yang telah ditentukan. Setiap sel dalam grid akan diisi oleh satu komponen.
+
+Deskripsi tentang GridLayout:
+
+1. Tata Letak Grid: GridLayout akan mengisi komponen-komponen GUI dalam bentuk grid atau tabel dengan jumlah baris dan kolom yang telah ditentukan. Setiap sel dalam grid akan diisi oleh satu komponen. Komponen-komponen akan diisi dari kiri ke kanan dan dari atas ke bawah.
+
+2. Jumlah Baris dan Kolom: Saat membuat objek GridLayout, Anda harus menentukan jumlah baris dan kolom yang diinginkan sebagai argumen konstruktor. Misalnya, new GridLayout(3, 4) akan membuat layout dengan 3 baris dan 4 kolom.
+
+3. Ukuran Komponen: Komponen-komponen dalam GridLayout akan memiliki ukuran yang sama untuk setiap sel dalam grid. Ukuran komponen ditentukan oleh ukuran konten terbesar di antara semua komponen dalam grid. Komponen akan diatur dalam ukuran sel yang sama sehingga tampilan terlihat rapi dan konsisten.
+
+4. Responsif terhadap Perubahan Ukuran: GridLayout adalah layout manager yang responsif terhadap perubahan ukuran kontainer. Jika ukuran kontainer berubah, ukuran komponen dalam GridLayout akan menyesuaikan diri dengan tata letak baru yang sesuai.
+
+5. Penataan Komponen: Komponen-komponen dalam GridLayout diatur secara sederhana dan seragam, cocok untuk tata letak antarmuka pengguna yang sederhana dengan jumlah komponen yang sama.
+
+Adapun berikut contoh kode dari Grid Layout:
+
+```Java
+package gui;
+
+import javax.swing.*;
+import java.awt.*;
+
+public class GridLayoutExample {
+    public static void main(String[] args) {
+            JFrame frame = new JFrame("Contoh GridLayout dengan Gap");
+            frame.setSize(300, 200);
+            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+            // JPanel dengan layout GridLayout (2 baris dan 3 kolom) dan gap 10 piksel
+            JPanel panel = new JPanel(new GridLayout(2, 3, 10, 10));
+            // Gap 10 piksel secara horizontal (hgap) dan vertikal (vgap)
+
+            // Menambahkan komponen-komponen ke dalam panel
+            panel.add(new JButton("Tombol 1"));
+            panel.add(new JButton("Tombol 2"));
+            panel.add(new JButton("Tombol 3"));
+            panel.add(new JButton("Tombol 4"));
+            panel.add(new JButton("Tombol 5"));
+            panel.add(new JButton("Tombol 6"));
+
+            frame.add(panel);
+            frame.setVisible(true);
+    }
+}
+```
+
+Adapun hasil output dari kode di atas adalah sebagai berikut:
+
+![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/9723fb54-5724-4167-b185-9d28b17a4beb)
+
