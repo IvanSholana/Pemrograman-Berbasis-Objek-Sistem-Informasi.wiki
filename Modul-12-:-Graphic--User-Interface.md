@@ -23,3 +23,22 @@ class Frame{
 Adapun hasil output dari kode di atas adalah sebagai berikut:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/54ab604b-0874-4097-95ce-7f42e1a8c018)
+
+# Membuat Container dengan JPanel
+`JPanel` adalah kelas dalam `Java Swing` yang merupakan salah satu komponen GUI untuk membungkus atau mengelompokkan komponen-komponen GUI lainnya dalam satu area yang dapat diatur tampilannya. `JPanel` berfungsi sebagai wadah atau container untuk menampung dan mengatur komponen-komponen GUI seperti tombol, label, kotak teks, dan komponen lainnya.
+
+```Java
+class Panel{
+    JPanel panel = new JPanel();
+    Panel(){
+        panel.setBackground(Color.RED); // Mengatur warna container
+        panel.setBounds(0,0,250,250);   // Mengatur posisi x dan y container serta panjang dan lebar container
+    }
+}
+```
+
+Dalam kode di atas kita akan membuat sebuah container dengan warna, posisi, dan ukuran yang sudah dijelaskan di atas. Container tersebut nantinya akan diisikan konten - konten dari `Jlabel` aplikasi. Adapun untuk ditampilkan diframe maka Panel tersebut haruslah diinputkan ke dalam objek frame dengan cara sebagai berikut:
+
+```Java
+frame.add(panel);
+```
