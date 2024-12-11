@@ -25,8 +25,6 @@ private Connection connect() {
    - `SQLException` ditangkap untuk menghindari crash jika koneksi gagal.
    - `RuntimeException` dilempar jika gagal terhubung, sehingga developer bisa mengetahui masalahnya.
 
----
-
 ### **2. Operasi CREATE**
 Kode:
 ```java
