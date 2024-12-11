@@ -149,12 +149,11 @@ public class FlowLayoutExample {
 
     }
 }
+```
 
 Adapun output dari kode di atas adalah sebagai berikut:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/5bf84a40-9579-4672-9fb8-e99112ebcab2)
-
-```
 
 ## Grid Layout
 GridLayout adalah salah satu layout manager dalam Java Swing yang digunakan untuk mengatur tata letak komponen-komponen GUI dalam bentuk grid atau tabel dengan jumlah baris dan kolom yang telah ditentukan. Setiap sel dalam grid akan diisi oleh satu komponen.
