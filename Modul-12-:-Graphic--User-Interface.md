@@ -206,3 +206,183 @@ Adapun hasil output dari kode di atas adalah sebagai berikut:
 
 ![image](https://github.com/IvanSholana/Pemrograman-Berbasis-Objek-Sistem-Informasi/assets/94579033/9723fb54-5724-4167-b185-9d28b17a4beb)
 
+Tentu, saya akan menjelaskan tentang `JTextField` dalam Java Swing, termasuk penggunaannya, cara konfigurasi, serta beberapa contoh kode yang dapat Anda implementasikan dalam aplikasi GUI.
+
+### 1. Pengertian JTextField
+`JTextField` adalah komponen dalam Java Swing yang memungkinkan pengguna untuk memasukkan dan mengedit satu baris teks. Sangat berguna untuk mengumpulkan input dari pengguna, seperti nama, alamat, atau nomor telepon.
+
+### 2. Membuat JTextField
+Pertama-tama, Anda perlu mengimpor kelas `JTextField` dari paket `javax.swing`.
+
+#### Kode Impor:
+```java
+import javax.swing.JTextField;
+```
+
+#### Membuat Instansi JTextField:
+```java
+JTextField textField = new JTextField(20); // 20 mengindikasikan lebar dari text field dalam karakter
+```
+Di sini, konstruktor `JTextField` menerima jumlah kolom, yang menentukan lebar preferensi dari text field berdasarkan jumlah karakter.
+
+### 3. Menambahkan JTextField ke JFrame
+Seperti `JButton`, `JTextField` juga harus ditambahkan ke `JFrame` atau `JPanel` untuk ditampilkan dalam GUI.
+
+#### Contoh Kode:
+```java
+import javax.swing.*;
+
+public class TextFieldExample {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Contoh JTextField");
+        JTextField textField = new JTextField(20);
+        
+        textField.setBounds(50, 100, 200, 30);
+        frame.add(textField);
+
+        frame.setSize(400, 400);
+        frame.setLayout(null);
+        frame.setVisible(true);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+```
+Dalam contoh di atas, `JTextField` ditambahkan ke frame dan frame tersebut disetel untuk ditampilkan.
+
+### 4. Mengambil Data dari JTextField
+Biasanya, Anda ingin mengambil input dari `JTextField` ketika pengguna melakukan aksi seperti menekan tombol.
+
+#### Contoh Kode Mengambil Data:
+```java
+import javax.swing.*;
+
+public class TextFieldActionExample {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Mengambil Data JTextField");
+        JTextField textField = new JTextField(20);
+        JButton button = new JButton("Submit");
+        
+        textField.setBounds(50, 50, 200, 30);
+        button.setBounds(50, 100, 95, 30);
+        frame.add(textField);
+        frame.add(button);
+        
+        button.addActionListener(e -> {
+            String text = textField.getText();
+            System.out.println("Input pengguna: " + text);
+        });
+
+        frame.setSize(400, 200);
+        frame.setLayout(null);
+        frame.setVisible(true);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+```
+Dalam contoh ini, ketika tombol "Submit" diklik, teks yang dimasukkan pengguna diambil dari `JTextField` dan ditampilkan di konsol.
+
+### 5. Mengatur Properti JTextField
+Anda dapat mengatur berbagai properti dari `JTextField` seperti placeholder, font, dan warna.
+
+#### Contoh Kode Pengaturan Properti:
+```java
+textField.setFont(new Font("Arial", Font.PLAIN, 14));
+textField.setForeground(Color.BLUE);
+textField.setBackground(Color.LIGHT_GRAY);
+textField.setText("Masukkan teks di sini...");
+```
+
+`JTextField` adalah komponen yang serba guna dalam pembuatan aplikasi dengan antarmuka pengguna grafis di Java Swing. Menggunakan `JTextField`, Anda dapat mengumpulkan input dari pengguna dengan cara yang efisien dan mudah.
+
+Tentu! JButton dalam Java Swing adalah komponen yang digunakan untuk membuat tombol interaktif dalam aplikasi GUI. Berikut ini adalah materi lengkap tentang JButton yang mencakup pengertian, cara penggunaan, serta beberapa contoh implementasi dalam kode:
+
+### 1. Pengertian JButton
+JButton adalah kelas dalam paket javax.swing yang digunakan untuk membuat tombol yang bisa diklik. Tombol ini dapat menampilkan teks atau gambar dan bisa dipicu untuk menjalankan aksi ketika diklik.
+
+### 2. Membuat JButton
+Untuk menggunakan JButton, pertama-tama Anda harus mengimpor kelas JButton dari paket javax.swing. Setelah itu, Anda bisa membuat instansi dari JButton.
+
+#### Kode Impor:
+```java
+import javax.swing.JButton;
+```
+
+#### Membuat Instansi JButton:
+```java
+JButton button = new JButton("Klik Saya");
+```
+Di sini, "Klik Saya" adalah teks yang akan ditampilkan pada tombol.
+
+### 3. Menambahkan JButton ke JFrame
+Untuk menampilkan JButton, Anda perlu menambahkannya ke komponen JFrame atau JPanel dalam aplikasi Swing Anda.
+
+#### Contoh Kode:
+```java
+import javax.swing.*;
+
+public class ButtonExample {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Contoh JButton");
+        JButton button = new JButton("Klik Saya");
+
+        button.setBounds(50, 100, 95, 30);
+        frame.add(button);
+
+        frame.setSize(300, 300);
+        frame.setLayout(null);
+        frame.setVisible(true);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+```
+Dalam contoh di atas, tombol ditambahkan ke frame, dan frame ditampilkan.
+
+### 4. Menambahkan Action Listener
+Untuk membuat JButton melakukan aksi ketika diklik, Anda perlu menambahkan ActionListener ke tombol tersebut.
+
+#### Contoh Kode ActionListener:
+```java
+button.addActionListener(new ActionListener() {
+    public void actionPerformed(ActionEvent e) {
+        // Kode yang akan dijalankan ketika tombol diklik
+        System.out.println("Tombol telah diklik");
+    }
+});
+```
+
+### 5. Menggunakan Icon pada JButton
+Anda juga dapat menambahkan ikon pada JButton dengan menggunakan ImageIcon.
+
+#### Contoh Kode dengan ImageIcon:
+```java
+import javax.swing.*;
+
+public class IconButtonExample {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Contoh JButton dengan Ikon");
+        ImageIcon icon = new ImageIcon("path_to_icon.png"); // Ganti dengan path ikon yang sesuai
+        JButton button = new JButton(icon);
+
+        button.setBounds(50, 100, 95, 30);
+        frame.add(button);
+
+        frame.setSize(300, 300);
+        frame.setLayout(null);
+        frame.setVisible(true);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    }
+}
+```
+
+### 6. Mengatur Tipografi dan Warna JButton
+Anda dapat mengatur font, warna teks, dan warna latar JButton.
+
+#### Contoh Kode Pengaturan Tampilan:
+```java
+button.setFont(new Font("Arial", Font.BOLD, 16));
+button.setForeground(Color.RED);
+button.setBackground(Color.BLACK);
+```
+
+Dengan memahami cara membuat dan mengkonfigurasi JButton, Anda dapat mulai membuat aplikasi GUI yang interaktif dan menarik menggunakan Java Swing.
+
